@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# miracle
 
-First, run the development server:
+a website for a cloud consulting company, built to present its services, share its story, and connect with people interested in what it offers.
+
+**[live demo](https://miracle-rose.vercel.app/)**
+
+---
+
+## overview
+
+miracle is a company website designed to showcase its cloud consulting services and provide visitors with the information they need through a clean and organized experience.
+
+the project includes dedicated pages for the companys services, about section, careers, and contact information, along with an faq section and a global presence display.
+
+## features
+
+- responsive design for different screen sizes
+- dedicated services and about pages
+- careers page with an application form
+- contact form with validation
+- faq section
+- global presence display
+- reusable components and shared sections
+- interactive user interface
+
+## built with
+
+- next.js
+- typescript
+- tailwind css
+- framer motion
+- zod
+
+## getting started
+
+to run the project locally:
 
 ```bash
+git clone https://github.com/OSAMA263/miracle.git
+cd miracle
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+open [http://localhost:3000](http://localhost:3000) to view the project.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## project notes
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+i built this project to create a complete company website while working with next.js, reusable components, form validation, and responsive layouts.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+built by [osama khaled](https://github.com/OSAMA263)
